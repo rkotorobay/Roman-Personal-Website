@@ -1,0 +1,78 @@
+body {
+    font-family: 'Courier New', Courier, monospace;
+    color: #292E1E;
+
+}
+
+nav ul li {
+    list-style: none;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    width: 40%
+}
+
+nav ul li:hover {
+    color: blue;
+    cursor: pointer;
+}
+
+#experiences p, #hobbies p {
+    color: #2C497F;
+}
+
+h1, h2, h3 {
+    color: #FE5F55;
+}
+
+h2 {
+    text-align: center;
+}
+
+#springfield {
+    width: 50rem;
+
+    margin: 1rem;
+
+    border-style: solid;
+    border-color: #2C497F;
+    border-width: 0.5rem;
+
+
+}
+
+#hobbies {
+    display: flex;
+    justify-content: space-around;
+}
+
+#experiences {
+    margin: 2rem;
+}
+
+#hobbies h3 {
+    text-align: center;
+}
+
+.hobby {
+    margin: 2rem;
+}
+
+#hero {
+    margin: 5rem 0 5rem 0;
+    text-align: center;
+}
+
+hr {
+    width: 80%;
+}
+
+h6 {
+    color: #FE5F55;
+    color: #FFF4EC;
+    color: #808A9F;
+    color: #2C497F;
+    color: #292E1E;
+}
