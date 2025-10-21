@@ -1,7 +1,13 @@
 body {
+    margin: 0;
+    padding: 0;
+
     font-family: 'Courier New', Courier, monospace;
     color: #292E1E;
+}
 
+nav {
+    background-color: #2C497F;
 }
 
 nav ul li {
@@ -9,6 +15,8 @@ nav ul li {
 }
 
 nav ul {
+    margin: 0;
+    padding: 2rem 0 2rem 0;
     display: flex;
     justify-content: space-around;
     width: 40%
@@ -17,6 +25,25 @@ nav ul {
 nav ul li:hover {
     color: blue;
     cursor: pointer;
+}
+
+li a {
+    text-decoration: none;
+    color: #FFF4EC;
+    font-size:x-large;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+
+#hero {
+    display: flex;
+    justify-content: space-around;
+
+    margin: 2rem 1rem 2rem 1rem;
+    text-align: center;
+}
+
+#hero-text {
+    margin: auto;
 }
 
 #experiences p, #hobbies p {
@@ -31,7 +58,7 @@ h2 {
     text-align: center;
 }
 
-#springfield {
+#main-image {
     width: 50rem;
 
     margin: 1rem;
@@ -48,10 +75,6 @@ h2 {
     justify-content: space-around;
 }
 
-#experiences {
-    margin: 2rem;
-}
-
 #hobbies h3 {
     text-align: center;
 }
@@ -60,10 +83,24 @@ h2 {
     margin: 2rem;
 }
 
-#hero {
-    margin: 5rem 0 5rem 0;
+#contacts {
+    display: flex;
+    justify-content: space-around;
+}
+
+#contacts h3 {
     text-align: center;
 }
+
+.contact {
+    margin: 2rem;
+}
+
+#experiences {
+    margin: 2rem;
+}
+
+
 
 hr {
     width: 80%;
