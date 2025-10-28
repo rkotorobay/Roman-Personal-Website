@@ -46,7 +46,7 @@ li a {
     margin: auto;
 }
 
-#experiences p, #hobbies p {
+#experiences p, #hobbies p, #about p {
     color: #2C497F;
 }
 
@@ -60,14 +60,12 @@ h2 {
 
 #main-image {
     width: 50rem;
-
     margin: 1rem;
-
-    border-style: solid;
-    border-color: #2C497F;
     border-width: 0.5rem;
+}
 
-
+#about {
+    margin: 2rem;
 }
 
 #hobbies {
@@ -99,8 +97,6 @@ h2 {
 #experiences {
     margin: 2rem;
 }
-
-
 
 hr {
     width: 80%;
